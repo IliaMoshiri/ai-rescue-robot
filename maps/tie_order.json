@@ -1,0 +1,10 @@
+{
+    "name": "Neighbor order example",
+    "cells": [
+        "...",
+        ".#.",
+        "..."
+    ],
+    "start": [1, 0],
+    "goals": [[1, 2]]
+}

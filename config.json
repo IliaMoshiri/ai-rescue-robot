@@ -1,0 +1,8 @@
+{
+  "edition": "student",
+  "bonus": {
+    "greedy": true,
+    "weighted_astar": true,
+    "multi_rescue": true
+  }
+}
